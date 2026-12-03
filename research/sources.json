@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "岩盤リラク 武蔵小金井店",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-22:00",
+      "月曜日の営業時間": "11:00-22:00",
+      "火曜日の営業時間": "11:00-22:00",
+      "水曜日の営業時間": "11:00-22:00",
+      "木曜日の営業時間": "11:00-22:00",
+      "金曜日の営業時間": "11:00-22:00",
+      "土曜日の営業時間": "11:00-22:00"
+    },
+    "source": "https://www.google.com/maps?cid=1284129918488121896",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "岩盤リラク 武蔵小金井店"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=1284129918488121896",
+    "https://rakuspa.com/musashi/facilities/relax/",
+    "https://reservia.jp/shop/9b4d5b85f8",
+    "https://www.instagram.com/rakuspastation_musashikoganei/"
+  ],
+  "photoSource": {
+    "folder": "1pIrRS8TV7EWjLZsc3fW5MbjZB1zEasf0",
+    "hero": {
+      "driveId": "1Xm6YTnAOFWUt5gVSMaEdpFXJAjIbtFdS",
+      "title": "29_施術の手元.jpg",
+      "width": 900,
+      "height": 675
+    },
+    "detail": {
+      "driveId": "1hg2RqTKoWG5SgqKfr7-rXDRyO8Gpmv6o",
+      "title": "30_首と頭のケア・施術風景.jpg",
+      "width": 1400,
+      "height": 934
+    }
+  },
+  "omissions": [
+    "主要施術の税込条件が予約項目で明示されないため料金は省略。オプションは表示分数とDurationが食い違うため拘束時間を確約しない。入館無料利用は元投稿のみのため本文で保証しない。治療・痩身等の効果保証は載せない。"
+  ]
+}
